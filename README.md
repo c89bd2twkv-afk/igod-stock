@@ -1,0 +1,1 @@
+# igod-stock
