@@ -1,0 +1,1 @@
+{"name": "Kalabacita Pop Inventario", "short_name": "XLOV Stock", "start_url": "./", "display": "standalone", "background_color": "#fff8fb", "theme_color": "#f8e9f1", "icons": [{"src": "icon.png", "sizes": "192x192", "type": "image/png"}, {"src": "icon512.png", "sizes": "512x512", "type": "image/png"}]}
